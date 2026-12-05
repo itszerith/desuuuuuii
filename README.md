@@ -1,21 +1,29 @@
-# Hey There! 👋
+<h1 align="center">Hi, I'm Desu</h1>
 
-I'm **Noel** an application and web developer passionate about building functional, user-friendly digital experiences. I enjoy crafting clean interfaces and developing reliable backend systems.
+<p align="center">
+  Application &amp; Full Stack Developer focused on clean interfaces and reliable backend systems.
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Currently-Coding-2563eb?style=flat-square" alt="Currently Coding" />
+  <img src="https://img.shields.io/badge/Status-Online-16a34a?style=flat-square" alt="Status Online" />
+</p>
 
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![Java](https://skillicons.dev/icons?i=java)
-![Kotlin](https://skillicons.dev/icons?i=kotlin)
-![Python](https://skillicons.dev/icons?i=python)
-![Firebase](https://skillicons.dev/icons?i=firebase)
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
-![Laravel](https://skillicons.dev/icons?i=laravel)
-![Supabase](https://skillicons.dev/icons?i=supabase)
-![Github](https://skillicons.dev/icons?i=github)
+---
 
-![Visual Studio Code](https://img.shields.io/badge/Currently-Coding-blue?logo=visualstudiocode&logoColor=white&style=for-the-badge)
-![Spotify](https://img.shields.io/badge/Listening-Nothing%20rn-1DB954?logo=spotify&logoColor=white&style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Online-brightgreen?style=for-the-badge)
+<h3 align="center">Tech Stack</h3>
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,kotlin,python,laravel,firebase,mongodb,supabase,github&perline=6" alt="Tech Stack" />
+</p>
+
+---
+
+<h3 align="center">Featured Project</h3>
+
+<p align="center">
+  <a href="https://github.com/desuuuuuii/Zero-Code">
+    <strong>Zero-Code</strong>
+  </a>
+  — Turn DeepSeek and Qwen in your browser into a local AI coding agent via MCP.
+</p>
