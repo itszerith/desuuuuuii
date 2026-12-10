@@ -10,8 +10,6 @@
   <img src="https://img.shields.io/badge/Status-Online-16a34a?style=flat-square" alt="Status Online" />
 </p>
 
----
-
 <h3 align="center">Tech Stack</h3>
 
 <p align="center">
@@ -28,8 +26,6 @@
 | **Tools** | GitHub |
 
 </div>
-
----
 
 <h3 align="center">Featured Project</h3>
 
